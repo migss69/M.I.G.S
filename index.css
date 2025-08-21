@@ -1,0 +1,531 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.link1 {
+    text-decoration: none;
+    color: white;
+}
+
+.link1 a:visited {
+    text-decoration: none;
+    color: white;
+}
+
+.link2 {
+    text-decoration: none;
+    color: black;
+}
+
+.link2 a:visited {
+    text-decoration: none;
+    color: black;
+}
+
+.link2 a:hover {
+    color: white;
+}
+
+#sec1 {
+    position: relative;
+    width: 1920px;
+    height: 50px;
+    background-color: #1E1F29;
+}
+
+#icon1 {
+    fill: red;
+    position: absolute;
+    top: 15px;
+    left: 300px;
+}
+
+#linkn {
+    position: absolute;
+    top: 16px;
+    left: 335px;
+}
+
+#icon2 {
+    fill: red;
+    position: absolute;
+    top: 15px;
+    left: 500px;
+}
+
+#linke {
+    position: absolute;
+    top: 16px;
+    left: 540px;
+}
+
+#sec2 {
+    position: relative;
+    height: 180px;
+    width: 1920px;
+    background-color: #15161D;
+    top: 0px;
+}
+
+#input1 {
+    position: absolute;
+    top: 70px;
+    left: 700px;
+    height: 40px;
+    width: 550px;
+    background-color: white;
+    border-radius: 50px 0 0 50px;
+    outline: 0;
+}
+
+#button1 {
+    position: absolute;
+    left: 1200px;
+    top: 70px;
+    height: 40px;
+    width: 100px;
+    border-radius: 50px 50px 50px 50px;
+    background-color: red;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+#icon3 {
+    fill: white;
+    position: absolute;
+    top: 75px;
+    left: 1720px;
+}
+
+#icon4 {
+    fill: white;
+    position: absolute;
+    top: 75px;
+    left: 1800px;
+}
+
+#text1 {
+    position: absolute;
+    top: 110px;
+    left: 1705px;
+}
+
+#text2 {
+    position: absolute;
+    top: 110px;
+    left: 1785px;
+}
+
+#icon5 {
+    fill: white;
+    position: absolute;
+    top: 75px;
+    left: 1400px;
+}
+
+#text3 {
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: gray;
+    font-weight: 600;
+    top: 75px;
+    left: 1450px;
+}
+
+#bolinha {
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 20px;
+    background-color: red;
+    color: white;
+    left: 1820px;
+    top: 58px;
+    padding-left: 5px;
+    padding-top: 1px;
+    font-weight: 550;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#sec3 {
+    position: relative;
+    height: 80px;
+    background-color: #D9D9D9;
+    width: 1920px;
+}
+
+#lv1 {
+    position: absolute;
+    top: 0;
+    height: 3px;
+    width: 1920px;
+    background-color: red;
+}
+
+#lv2 {
+    position: absolute;
+    top: 780px;
+    z-index: 1;
+    height: 3px;
+    width: 1920px;
+    background-color: red;
+}
+
+#linkh {
+    position: absolute;
+    top: 32px;
+    left: 200px;
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#linkh a:link {
+    color: red;
+}
+
+#linkh a:visited {
+    color: red;
+}
+
+.link2 {
+    color: black;
+    transition: 0.3s;
+    position: absolute;
+    top: 32px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.link2 a:link {
+    text-decoration: none;
+}
+
+.link2 a:visited {
+    text-decoration: none;
+}
+
+.link2:hover {
+    color: red;
+}
+
+#smart {
+    left: 272px;
+}
+
+#pecas {
+    left: 390px;
+}
+
+#acess {
+    left: 485px;
+}
+
+#video {
+    left: 590px;
+}
+
+#sec4 {
+    position: relative;
+    height: 700px;
+    background-color: #D9D9D9;
+    width: 1920px;
+}
+
+#borda {
+    height: 1px;
+    width: 1920px;
+    border-top: 1.3px groove gray;
+    position: absolute;
+    top: 310px;
+    z-index: 1;
+}
+
+#prod a:visited {
+    color: black;
+}
+
+#prod a:link {
+    color: black;
+}
+
+#prod {
+    position: absolute;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    top: 30px;
+    left: 100px;
+    color: black;
+}
+
+.fb {
+    position: absolute;
+    height: 370px;
+    width: 300px;
+    background-color: white;
+    top: 200px;
+}
+
+#prod1 {
+    left: 320px;
+}
+
+
+#prod2 {
+    left: 820px;
+}
+
+#prod3 {
+    left: 1320px;
+}
+
+#img1 {
+    height: 250px;
+    width: 250px;
+    position: absolute;
+    left: 30px;
+    top: 10px;
+}
+
+#img2 {
+    height: 270px;
+    width: 270px;
+    position: absolute;
+    left: 16px;
+    top: -5px;
+}
+
+#img3 {
+    height: 250px;
+    width: 250px;
+    position: absolute;
+    left: 28px;
+    top: 0px;
+}
+
+h3 {
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+#rtx {
+    top: 250px;
+    left: 110px;
+}
+
+#iph {
+    top: 250px;
+    left: 110px;
+}
+
+#ali {
+    top: 250px;
+    left: 85px;
+}
+
+#bordap1 {
+    border-top: 1.3px groove gray;
+    width: 250px;
+    position: absolute;
+    left: 25px;
+    top: 290px;
+}
+
+#bordap2 {
+    border-top: 1.3px groove gray;
+    width: 250px;
+    position: absolute;
+    left: 25px;
+    top: 290px;
+}
+
+#bordap3 {
+    border-top: 1.3px groove gray;
+    width: 250px;
+    position: absolute;
+    left: 25px;
+    top: 290px;
+}
+
+#btnp1 {
+    position: absolute;
+    color: red;
+    top: 315px;
+    left: 95px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+#btnp2 {
+    position: absolute;
+    color: red;
+    top: 315px;
+    left: 95px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+#btnp3 {
+    position: absolute;
+    color: red;
+    top: 315px;
+    left: 95px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+#seta1 {
+    position: absolute;
+    top: 350px;
+    left: 150px;
+}
+
+#seta2 {
+    position: absolute;
+    top: 350px;
+    left: 1750px;
+}
+
+#bar1 {
+    position: absolute;
+    left: 715px;
+    top: 380px;
+}
+
+#bar2 {
+    position: absolute;
+    left: 1215px;
+    top: 380px;
+}
+
+#sec5 {
+    position: relative;
+    height: 150px;
+    background-color: #282c44;
+    width: 1920px;
+}
+
+#sec6 {
+    position: relative;
+    height: 430px;
+    background-color: #15161D;
+    width: 1920px;
+}
+
+#au {
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    top: 70px;
+    left: 200px;
+}
+
+#pd {
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    top: 70px;
+    left: 900px;
+}
+
+#iconf {
+    fill: red;
+    position: absolute;
+    top: 140px;
+    left: 200px;
+}
+
+#iconf2 {
+    fill: red;
+    position: absolute;
+    top: 210px;
+    left: 200px;
+}
+
+#iconf3 {
+    fill: red;
+    position: absolute;
+    top: 280px;
+    left: 200px;
+}
+
+#f {
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    top: 142px;
+    left: 240px;
+}
+
+#f2 {
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    top: 212px;
+    left: 240px;
+}
+
+#f3 {
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    top: 282px;
+    left: 240px;
+}
+
+.f {
+    color: lightgray;
+    text-decoration: none;
+}
+
+#smart2 {
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    top: 142px;
+    left: 900px;
+}
+
+#peças2 {
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    top: 212px;
+    left: 900px;
+}
+
+#acess2 {
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    top: 282px;
+    left: 900px;
+}
+
+#logo2 {
+    position: absolute;
+    top: 50px;
+    left: 1350px;
+}
+
+#logo {
+    position: absolute;
+    top: 40px;
+    left: 280px;
+    background-image: url(logo1.png);
+}
+
+#blaze1 {
+    position: absolute;
+    top: 45px;
+    left: 800px;
+}
